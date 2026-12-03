@@ -8,14 +8,14 @@
   <meta name="keywords" content="Md. Kabir Hossain, Network Architect, Cyber Security Specialist, Server Administrator, Enterprise Networking, BGP, OSPF, Cisco, Juniper, MikroTik, Linux Server, Windows Server, Zero Trust Security, Firewall, Bangladesh" />
   <meta name="author" content="Md. Kabir Hossain" />
   <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://kabirhossain.github.io/" />
+  <link rel="canonical" href="https://kabirhossain-ntp.github.io/" />
 
   <!-- Open Graph / Social SEO -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Md. Kabir Hossain | Network, Server &amp; Cyber Security Architect" />
   <meta property="og:description" content="10+ years of experience designing resilient enterprise networks, high-availability server infrastructures, and zero-trust cyber security systems." />
   <meta property="og:image" content="1000002099.jpg" />
-  <meta property="og:url" content="https://kabirhossain.github.io/" />
+  <meta property="og:url" content="https://kabirhossain-ntp.github.io/" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
@@ -30,8 +30,13 @@
     "@type": "Person",
     "name": "Md. Kabir Hossain",
     "jobTitle": "Senior Network, Server & Cyber Security Architect",
+    "email": "mailto:kabir.ntp@gmail.com",
     "description": "Enterprise Network, Server Infrastructure, and Cyber Security specialist with over 10 years of experience in routing & switching, high-availability server administration, and zero-trust network defense.",
     "image": "1000002099.jpg",
+    "sameAs": [
+      "https://www.linkedin.com/in/kabirhossain99",
+      "https://github.com/kabirhossain-ntp"
+    ],
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Dhaka",
@@ -84,11 +89,26 @@
     }
   </script>
 
+  <!-- Apply saved theme before paint to prevent flash -->
+  <script>
+    (function () {
+      try {
+        const savedTheme = localStorage.getItem('mkh-theme');
+        if (savedTheme === 'light') {
+          document.documentElement.classList.remove('dark');
+        } else {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
   <style>
     body {
       background-color: #050811;
       color: #e2e8f0;
       overflow-x: hidden;
+      transition: background-color 0.25s ease, color 0.25s ease;
     }
     .cyber-grid {
       background-image:
@@ -101,6 +121,7 @@
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border: 1px solid rgba(30, 41, 59, 0.9);
+      transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
     }
     .glass-panel:hover {
       border-color: rgba(6, 182, 212, 0.45);
@@ -122,6 +143,110 @@
     .pulse-dot {
       animation: pulseDot 2s infinite ease-in-out;
     }
+
+    /* =========================================================
+       LIGHT THEME OVERRIDES (when html does not have .dark)
+       ========================================================= */
+    html:not(.dark) body {
+      background-color: #f1f5f9;
+      color: #0f172a;
+    }
+    html:not(.dark) .cyber-grid {
+      background-image:
+        linear-gradient(to right, rgba(2, 132, 199, 0.07) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(2, 132, 199, 0.07) 1px, transparent 1px);
+    }
+    html:not(.dark) .glass-panel {
+      background: rgba(255, 255, 255, 0.88);
+      border-color: rgba(203, 213, 225, 0.95);
+      box-shadow: 0 8px 24px -6px rgba(15, 23, 42, 0.07);
+    }
+    html:not(.dark) .glass-panel:hover {
+      border-color: rgba(2, 132, 199, 0.55);
+    }
+    html:not(.dark) .glow-cyan {
+      box-shadow: 0 14px 36px -8px rgba(2, 132, 199, 0.16);
+    }
+    html:not(.dark) .hud-corner {
+      border-color: #0284c7;
+    }
+    html:not(.dark) header.glass-panel {
+      border-bottom-color: rgba(203, 213, 225, 0.9);
+    }
+    html:not(.dark) section,
+    html:not(.dark) footer {
+      border-color: rgba(203, 213, 225, 0.85) !important;
+    }
+    html:not(.dark) .text-white:not(.keep-white) {
+      color: #0f172a !important;
+    }
+    html:not(.dark) .text-slate-200:not(.keep-white) {
+      color: #1e293b !important;
+    }
+    html:not(.dark) .text-slate-300:not(.keep-white) {
+      color: #334155 !important;
+    }
+    html:not(.dark) .text-slate-400:not(.keep-white) {
+      color: #475569 !important;
+    }
+    html:not(.dark) .text-cyan-400:not(.keep-cyan),
+    html:not(.dark) .text-cyan-300:not(.keep-cyan) {
+      color: #0284c7 !important;
+    }
+    html:not(.dark) .text-emerald-400:not(.keep-emerald),
+    html:not(.dark) .text-emerald-300:not(.keep-emerald) {
+      color: #059669 !important;
+    }
+    html:not(.dark) .text-emerald-200 {
+      color: #065f46 !important;
+    }
+    html:not(.dark) .text-sky-400,
+    html:not(.dark) .text-sky-300 {
+      color: #0369a1 !important;
+    }
+    html:not(.dark) .text-amber-400:not(.keep-amber) {
+      color: #b45309 !important;
+    }
+    html:not(.dark) .bg-slate-900,
+    html:not(.dark) .bg-slate-900\/90,
+    html:not(.dark) .bg-slate-950\/70 {
+      background-color: #f8fafc !important;
+      border-color: #cbd5e1 !important;
+    }
+    html:not(.dark) .bg-emerald-950\/30 {
+      background-color: #ecfdf5 !important;
+      border-color: #a7f3d0 !important;
+    }
+    html:not(.dark) .border-slate-800,
+    html:not(.dark) .border-slate-800\/90,
+    html:not(.dark) .border-slate-700 {
+      border-color: #cbd5e1 !important;
+    }
+    html:not(.dark) input:not(#terminalInput),
+    html:not(.dark) select,
+    html:not(.dark) textarea {
+      background-color: #ffffff !important;
+      color: #0f172a !important;
+      border-color: #cbd5e1 !important;
+    }
+    html:not(.dark) .hero-gradient-title {
+      background-image: linear-gradient(to right, #0284c7, #0369a1, #059669) !important;
+    }
+
+    /* High-contrast text selection in both Dark and Light themes */
+    html.dark ::selection,
+    html.dark *::selection {
+      background-color: rgba(6, 182, 212, 0.38) !important;
+      color: #ffffff !important;
+      -webkit-text-fill-color: #ffffff !important;
+    }
+    html:not(.dark) ::selection,
+    html:not(.dark) *::selection {
+      background-color: #0284c7 !important;
+      color: #ffffff !important;
+      -webkit-text-fill-color: #ffffff !important;
+    }
+
     @media print {
       #nocCanvas, nav, #terminal, .no-print { display: none !important; }
       body { background: #ffffff !important; color: #0f172a !important; }
@@ -129,21 +254,21 @@
     }
   </style>
 </head>
-<body class="font-sans antialiased selection:bg-cyan-500/30 selection:text-cyan-200 cyber-grid">
+<body class="font-sans antialiased cyber-grid">
 
   <!-- Animated Background Topology Canvas -->
   <canvas id="nocCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-55"></canvas>
 
   <!-- Sticky Navigation Header -->
   <header class="sticky top-0 z-40 glass-panel border-b border-slate-800/80">
-    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between" aria-label="Primary Navigation">
+    <nav class="w-[94%] sm:w-[90%] lg:w-[80%] max-w-[1800px] mx-auto px-2 sm:px-4 h-16 flex items-center justify-between" aria-label="Primary Navigation">
       <a href="#hero" class="flex items-center gap-3 group">
         <div class="w-9 h-9 rounded-lg bg-cyan-500/10 border border-cyan-500/40 flex items-center justify-center font-mono font-bold text-cyan-400 group-hover:bg-cyan-500/20 transition">
           KH
         </div>
         <div>
           <span class="font-bold text-white tracking-tight block leading-none">Md. Kabir Hossain</span>
-          <span class="font-mono text-[10px] text-cyan-400 tracking-widest uppercase">NOC // SEC ARCHITECT</span>
+          <span class="font-mono text-[10px] text-cyan-400 tracking-widest uppercase">Network & System Administrator</span>
         </div>
       </a>
 
@@ -151,15 +276,59 @@
         <a href="#expertise" class="hover:text-cyan-400 transition">Core Domains</a>
         <a href="#terminal" class="hover:text-cyan-400 transition">NOC Terminal</a>
         <a href="#projects" class="hover:text-cyan-400 transition">Deployments</a>
-        <a href="#experience" class="hover:text-cyan-400 transition">10+ Yrs Track</a>
+        <a href="#experience" class="hover:text-cyan-400 transition">Experience</a>
         <a href="#contact" class="hover:text-cyan-400 transition">Contact</a>
       </div>
 
-      <div class="flex items-center gap-3">
-        <span class="hidden sm:inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 font-mono text-xs text-emerald-400">
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <span class="hidden xl:inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 font-mono text-xs text-emerald-400">
           <span class="w-2 h-2 rounded-full bg-emerald-400 pulse-dot"></span>
           AVAILABLE FOR CONSULTING
         </span>
+
+        <!-- Navbar LinkedIn & GitHub Quick Icon Buttons -->
+        <a
+          href="https://www.linkedin.com/in/kabirhossain99"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn Profile"
+          title="Connect on LinkedIn"
+          class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-slate-900 hover:bg-sky-500/15 border border-slate-700 hover:border-sky-500/50 text-sky-400 transition"
+        >
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>
+        </a>
+        <a
+          href="https://github.com/kabirhossain-ntp"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub Profile"
+          title="View GitHub Repositories"
+          class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-slate-900 hover:bg-cyan-500/15 border border-slate-700 hover:border-cyan-500/50 text-slate-200 hover:text-cyan-400 transition"
+        >
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        </a>
+
+        <!-- Dark / Light Theme Toggle Switch -->
+        <button
+          id="themeToggleBtn"
+          type="button"
+          onclick="toggleTheme()"
+          aria-label="Toggle Dark and Light Theme"
+          title="Switch Dark / Light Theme"
+          class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-slate-900 hover:bg-cyan-500/15 border border-slate-700 hover:border-cyan-500/50 text-slate-200 font-mono text-xs font-medium transition"
+        >
+          <!-- Sun Icon (shown in Dark Mode to switch to Light) -->
+          <svg id="sunIcon" class="w-4 h-4 text-amber-400 keep-amber" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+          </svg>
+          <!-- Moon Icon (shown in Light Mode to switch to Dark) -->
+          <svg id="moonIcon" class="w-4 h-4 text-sky-600 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+          </svg>
+          <span id="themeToggleLabel" class="hidden sm:inline">Light</span>
+        </button>
+
         <a href="#contact" class="px-4 py-2 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold text-sm transition shadow-lg shadow-cyan-500/20">
           Hire / Connect
         </a>
@@ -170,7 +339,7 @@
   <main class="relative z-10">
 
     <!-- FIRST PAGE HERO SECTION WITH PORTRAIT -->
-    <section id="hero" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-20 lg:pt-16 lg:pb-24">
+    <section id="hero" class="w-[94%] sm:w-[90%] lg:w-[80%] max-w-[1800px] mx-auto px-2 sm:px-4 pt-10 pb-20 lg:pt-16 lg:pb-24">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
 
         <!-- Left Column: Executive Intro & Telemetry Metrics -->
@@ -185,7 +354,7 @@
             <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.1]">
               Md. Kabir Hossain
             </h1>
-            <h2 class="text-xl sm:text-2xl font-bold bg-gradient-to-r from-cyan-400 via-sky-300 to-emerald-400 bg-clip-text text-transparent">
+            <h2 class="hero-gradient-title text-xl sm:text-2xl font-bold bg-gradient-to-r from-cyan-400 via-sky-300 to-emerald-400 bg-clip-text text-transparent">
               Architecting Resilient Enterprise Networks, HA Servers &amp; Zero-Trust Cyber Defense
             </h2>
           </div>
@@ -195,7 +364,7 @@
           </p>
 
           <!-- Primary CTA Buttons -->
-          <div class="flex flex-wrap items-center gap-4 pt-2 no-print">
+          <div class="flex flex-wrap items-center gap-3.5 pt-2 no-print">
             <a href="#projects" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-slate-950 font-bold text-sm sm:text-base transition shadow-lg shadow-cyan-500/25 flex items-center gap-2">
               <span>Explore Case Studies</span>
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
@@ -204,9 +373,34 @@
               <span class="text-emerald-400">$</span>
               <span>Launch NOC Shell</span>
             </a>
-            <button onclick="window.print()" class="px-5 py-3.5 rounded-xl border border-slate-700 hover:border-slate-500 text-slate-300 hover:text-white text-sm font-medium transition">
+            <button type="button" onclick="window.print()" class="px-5 py-3.5 rounded-xl border border-slate-700 hover:border-slate-500 text-slate-300 hover:text-white text-sm font-medium transition">
               Print / Save PDF
             </button>
+          </div>
+
+          <!-- LinkedIn & GitHub Profile Buttons -->
+          <div class="flex flex-wrap items-center gap-3 pt-1 no-print">
+            <a
+              href="https://www.linkedin.com/in/kabirhossain99"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl glass-panel hover:border-sky-400/60 text-sky-400 font-mono text-xs sm:text-sm font-semibold transition"
+            >
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>
+              <span>LinkedIn Profile</span>
+              <span class="text-[11px] opacity-75">↗</span>
+            </a>
+
+            <a
+              href="https://github.com/kabirhossain-ntp"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl glass-panel hover:border-cyan-400/60 text-slate-200 hover:text-cyan-400 font-mono text-xs sm:text-sm font-semibold transition"
+            >
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              <span>GitHub Repositories</span>
+              <span class="text-[11px] opacity-75">↗</span>
+            </a>
           </div>
 
           <!-- 4 Key Telemetry KPIs -->
@@ -269,10 +463,10 @@
               <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950 via-slate-950/75 to-transparent p-4 pt-12">
                 <div class="flex items-end justify-between gap-2">
                   <div>
-                    <p class="text-white font-bold text-base leading-tight">Md. Kabir Hossain</p>
-                    <p class="font-mono text-xs text-cyan-300 mt-0.5">Network • Server • Cyber Security</p>
+                    <p class="text-white keep-white font-bold text-base leading-tight">Md. Kabir Hossain</p>
+                    <p class="font-mono text-xs text-cyan-300 keep-cyan mt-0.5">Network • Server • Cyber Security</p>
                   </div>
-                  <span class="px-2.5 py-1 rounded-md bg-cyan-500/20 border border-cyan-400/40 font-mono text-[11px] text-cyan-300">
+                  <span class="px-2.5 py-1 rounded-md bg-cyan-500/20 border border-cyan-400/40 font-mono text-[11px] text-cyan-300 keep-cyan">
                     10+ YRS EXP
                   </span>
                 </div>
@@ -301,7 +495,7 @@
     </section>
 
     <!-- CORE TECHNICAL DOMAINS -->
-    <section id="expertise" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-slate-800/70">
+    <section id="expertise" class="w-[94%] sm:w-[90%] lg:w-[80%] max-w-[1800px] mx-auto px-2 sm:px-4 py-16 border-t border-slate-800/70">
       <div class="max-w-3xl mb-12">
         <span class="font-mono text-xs text-cyan-400 uppercase tracking-widest">// 01. ARCHITECTURAL PILLARS</span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Core Infrastructure &amp; Security Domains</h2>
@@ -389,7 +583,7 @@
     </section>
 
     <!-- INTERACTIVE NOC DIAGNOSTIC TERMINAL -->
-    <section id="terminal" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-slate-800/70">
+    <section id="terminal" class="w-[94%] sm:w-[90%] lg:w-[80%] max-w-[1800px] mx-auto px-2 sm:px-4 py-16 border-t border-slate-800/70">
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
         <div>
           <span class="font-mono text-xs text-emerald-400 uppercase tracking-widest">// 02. LIVE INTERACTIVE CONSOLE</span>
@@ -399,48 +593,48 @@
 
         <!-- Quick Command Chips -->
         <div class="flex flex-wrap gap-2 font-mono text-xs">
-          <button onclick="runCommand('whoami')" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-cyan-500/20 border border-slate-700 hover:border-cyan-500/50 text-cyan-300 transition">whoami</button>
-          <button onclick="runCommand('show bgp summary')" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-cyan-500/20 border border-slate-700 hover:border-cyan-500/50 text-cyan-300 transition">show bgp summary</button>
-          <button onclick="runCommand('systemctl status cluster')" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-cyan-500/20 border border-slate-700 hover:border-cyan-500/50 text-sky-300 transition">systemctl status cluster</button>
-          <button onclick="runCommand('audit --zero-trust')" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-emerald-500/20 border border-slate-700 hover:border-emerald-500/50 text-emerald-300 transition">audit --zero-trust</button>
-          <button onclick="runCommand('clear')" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-rose-500/20 border border-slate-700 hover:border-rose-500/50 text-rose-300 transition">clear</button>
+          <button type="button" onclick="runCommand('whoami')" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-cyan-500/20 border border-slate-700 hover:border-cyan-500/50 text-cyan-300 transition">whoami</button>
+          <button type="button" onclick="runCommand('show bgp summary')" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-cyan-500/20 border border-slate-700 hover:border-cyan-500/50 text-cyan-300 transition">show bgp summary</button>
+          <button type="button" onclick="runCommand('systemctl status cluster')" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-cyan-500/20 border border-slate-700 hover:border-cyan-500/50 text-sky-300 transition">systemctl status cluster</button>
+          <button type="button" onclick="runCommand('audit --zero-trust')" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-emerald-500/20 border border-slate-700 hover:border-emerald-500/50 text-emerald-300 transition">audit --zero-trust</button>
+          <button type="button" onclick="runCommand('clear')" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-rose-500/20 border border-slate-700 hover:border-rose-500/50 text-rose-300 transition">clear</button>
         </div>
       </div>
 
-      <div class="glass-panel rounded-2xl overflow-hidden border border-slate-700/80 shadow-2xl">
-        <!-- Terminal Titlebar -->
-        <div class="bg-slate-900/95 px-4 py-3 border-b border-slate-800 flex items-center justify-between">
+      <div id="terminalShell" class="glass-panel rounded-2xl overflow-hidden border border-slate-700/80 shadow-2xl">
+        <!-- Terminal Titlebar (kept dark in both themes) -->
+        <div class="bg-[#0f172a] px-4 py-3 border-b border-slate-800 flex items-center justify-between">
           <div class="flex items-center gap-2">
             <span class="w-3 h-3 rounded-full bg-rose-500"></span>
             <span class="w-3 h-3 rounded-full bg-amber-400"></span>
             <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
-            <span class="ml-2 font-mono text-xs text-slate-400">kabir@noc-core-01:~ (ssh-ed25519)</span>
+            <span class="ml-2 font-mono text-xs text-slate-400 keep-white">kabir@noc-core-01:~ (ssh-ed25519)</span>
           </div>
-          <span class="font-mono text-[11px] text-emerald-400">UPTIME: 3650 DAYS</span>
+          <span class="font-mono text-[11px] text-emerald-400 keep-emerald">UPTIME: 3650 DAYS</span>
         </div>
 
         <!-- Terminal Output Screen -->
         <div id="terminalOutput" class="p-5 font-mono text-xs sm:text-sm space-y-2.5 max-h-80 overflow-y-auto bg-[#04070f]">
-          <div class="text-slate-400">Welcome to <span class="text-cyan-400 font-semibold">MKH-NOC-OS v10.4</span> — Md. Kabir Hossain Interactive Infrastructure Console.</div>
-          <div class="text-slate-400">Type <span class="text-emerald-400">help</span> or click any diagnostic command above to inspect live telemetry.</div>
+          <div class="text-slate-400 keep-white">Welcome to <span class="text-cyan-400 keep-cyan font-semibold">MKH-NOC-OS v10.4</span> — Md. Kabir Hossain Interactive Infrastructure Console.</div>
+          <div class="text-slate-400 keep-white">Type <span class="text-emerald-400 keep-emerald">help</span> or click any diagnostic command above to inspect live telemetry.</div>
         </div>
 
         <!-- Terminal Input Line -->
-        <form id="terminalForm" class="px-5 py-3 bg-slate-950 border-t border-slate-800/90 flex items-center gap-2 font-mono text-xs sm:text-sm">
-          <span class="text-emerald-400 shrink-0">kabir@noc-core-01:~$</span>
+        <form id="terminalForm" class="px-5 py-3 bg-[#020617] border-t border-slate-800/90 flex items-center gap-2 font-mono text-xs sm:text-sm">
+          <span class="text-emerald-400 keep-emerald shrink-0">kabir@noc-core-01:~$</span>
           <input
             id="terminalInput"
             type="text"
             autocomplete="off"
             placeholder="Enter command (e.g., show bgp summary)..."
-            class="w-full bg-transparent text-white focus:outline-none placeholder:text-slate-600"
+            class="w-full bg-transparent text-white keep-white focus:outline-none placeholder:text-slate-600"
           />
         </form>
       </div>
     </section>
 
     <!-- FILTERABLE ARCHITECTURE DEPLOYMENTS / CASE STUDIES -->
-    <section id="projects" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-slate-800/70">
+    <section id="projects" class="w-[94%] sm:w-[90%] lg:w-[80%] max-w-[1800px] mx-auto px-2 sm:px-4 py-16 border-t border-slate-800/70">
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
         <div>
           <span class="font-mono text-xs text-cyan-400 uppercase tracking-widest">// 03. PRODUCTION CASE STUDIES</span>
@@ -449,10 +643,10 @@
 
         <!-- Filter Buttons -->
         <div class="flex flex-wrap gap-2" id="filterButtons">
-          <button data-filter="all" class="filter-btn active px-4 py-2 rounded-xl bg-cyan-500 text-slate-950 font-semibold text-xs sm:text-sm transition">All Deployments</button>
-          <button data-filter="networking" class="filter-btn px-4 py-2 rounded-xl glass-panel text-slate-300 hover:text-white text-xs sm:text-sm transition">Networking</button>
-          <button data-filter="server" class="filter-btn px-4 py-2 rounded-xl glass-panel text-slate-300 hover:text-white text-xs sm:text-sm transition">Server &amp; Cloud</button>
-          <button data-filter="security" class="filter-btn px-4 py-2 rounded-xl glass-panel text-slate-300 hover:text-white text-xs sm:text-sm transition">Cyber Security</button>
+          <button type="button" data-filter="all" class="filter-btn active px-4 py-2 rounded-xl bg-cyan-500 text-slate-950 font-semibold text-xs sm:text-sm transition">All Deployments</button>
+          <button type="button" data-filter="networking" class="filter-btn px-4 py-2 rounded-xl glass-panel text-slate-300 hover:text-white text-xs sm:text-sm transition">Networking</button>
+          <button type="button" data-filter="server" class="filter-btn px-4 py-2 rounded-xl glass-panel text-slate-300 hover:text-white text-xs sm:text-sm transition">Server &amp; Cloud</button>
+          <button type="button" data-filter="security" class="filter-btn px-4 py-2 rounded-xl glass-panel text-slate-300 hover:text-white text-xs sm:text-sm transition">Cyber Security</button>
         </div>
       </div>
 
@@ -461,57 +655,83 @@
       </div>
     </section>
 
-    <!-- 10+ YEARS EXPERIENCE & CERTIFICATION TRACK -->
-    <section id="experience" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-slate-800/70">
+    <!-- EXPERIENCE & CERTIFICATION TRACK (REFERENCED FROM UPLOADED CV) -->
+    <section id="experience" class="w-[94%] sm:w-[90%] lg:w-[80%] max-w-[1800px] mx-auto px-2 sm:px-4 py-16 border-t border-slate-800/70">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
         <div class="lg:col-span-5">
-          <span class="font-mono text-xs text-emerald-400 uppercase tracking-widest">// 04. DECADE OF ENGINEERING</span>
-          <h2 class="text-3xl font-extrabold text-white mt-2">10+ Years Career &amp; Technical Track</h2>
+          <span class="font-mono text-xs text-emerald-400 uppercase tracking-widest">// 04. CAREER &amp; FIELD TRACK</span>
+          <h2 class="text-3xl font-extrabold text-white mt-2">Professional Experience &amp; Certifications</h2>
           <p class="text-slate-400 text-sm sm:text-base mt-3 leading-relaxed">
-            A decade of hands-on leadership across enterprise network architecture, server administration, cyber defense, and technical mentorship.
+            7+ years of hands-on operational experience across technical training, 24/7 ISP NOC engineering, national IT infrastructure deployment, and Network &amp; DevOps operations.
           </p>
 
           <div class="mt-6 glass-panel rounded-2xl p-5 space-y-3">
-            <h3 class="font-mono text-xs text-cyan-400 uppercase tracking-wider">Vendor &amp; Domain Proficiency</h3>
+            <h3 class="font-mono text-xs text-cyan-400 uppercase tracking-wider">Vendor Certifications &amp; Credentials</h3>
             <div class="flex flex-wrap gap-2 font-mono text-xs">
+              <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200">Microsoft Certified Trainer (MCT)</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200">Microsoft Certified Solutions Associate (MCSA)</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200">Red Hat Certified System Administrator (RHCSA)</span>
               <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200">Cisco CCNA / CCNP Track</span>
-              <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200">Juniper JNCIA-Junos</span>
-              <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200">MikroTik MTCNA / MTCRE</span>
-              <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200">Linux &amp; Windows Server</span>
-              <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200">FortiGate / NGFW Security</span>
-              <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200">AWS Cloud Infrastructure</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200">CompTIA A+ &amp; CompTIA N+</span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200">NSDA IT Support Services (Level-3)</span>
             </div>
           </div>
         </div>
 
         <div class="lg:col-span-7 space-y-5">
+          <!-- Role 1 -->
           <div class="glass-panel rounded-2xl p-6 border-l-4 border-l-cyan-400">
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <h3 class="text-lg font-bold text-white">Senior Network, Server &amp; Cyber Security Architect</h3>
-              <span class="font-mono text-xs px-2.5 py-1 rounded bg-cyan-500/15 text-cyan-300">2021 — Present</span>
+              <div>
+                <h3 class="text-lg font-bold text-white">Network &amp; System Administrator</h3>
+                <p class="font-mono text-xs text-cyan-400 mt-0.5">E-Learning &amp; Earning Ltd. • Kallyanpur, Dhaka</p>
+              </div>
+              <span class="font-mono text-xs px-2.5 py-1 rounded bg-cyan-500/15 text-cyan-300">Sep 01, 2025 — Present</span>
             </div>
-            <p class="text-slate-300 text-sm mt-2 leading-relaxed">
-              Leading enterprise backbone engineering, multi-site BGP/OSPF routing, high-availability Linux/Windows virtualization clusters, and Zero-Trust NGFW security transformations across mission-critical organizations.
+            <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+              Delivering practical networking instruction and Packet Tracer / GNS3 lab simulations across LAN/WAN, TCP/IP, routing, switching, and firewalls, while teaching CCNA, CCNP, CompTIA A+/N+, Windows Server, and Linux Server Administration.
             </p>
           </div>
 
+          <!-- Role 2 -->
           <div class="glass-panel rounded-2xl p-6 border-l-4 border-l-emerald-400">
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <h3 class="text-lg font-bold text-white">Lead Network &amp; Systems Trainer / Technical Mentor</h3>
-              <span class="font-mono text-xs px-2.5 py-1 rounded bg-emerald-500/15 text-emerald-300">5+ Years Instruction</span>
+              <div>
+                <h3 class="text-lg font-bold text-white">Support Engineer (NOC)</h3>
+                <p class="font-mono text-xs text-emerald-400 mt-0.5">Exord Online • Banasree, Dhaka</p>
+              </div>
+              <span class="font-mono text-xs px-2.5 py-1 rounded bg-emerald-500/15 text-emerald-300">Aug 01, 2024 — Aug 30, 2025</span>
             </div>
-            <p class="text-slate-300 text-sm mt-2 leading-relaxed">
-              Trained hundreds of aspiring network and system engineers in Cisco CCNA, Juniper Junos, MikroTik RouterOS, Linux/Windows Server administration, and enterprise NOC troubleshooting labs.
+            <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+              Conducted continuous 24/7 NOC surveillance of network performance, link health, and security; diagnosed and resolved enterprise/customer router and WAN configuration issues; and detected and mitigated network security threats and vulnerabilities.
             </p>
           </div>
 
+          <!-- Role 3 -->
           <div class="glass-panel rounded-2xl p-6 border-l-4 border-l-sky-400">
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <h3 class="text-lg font-bold text-white">Network &amp; System Operations Engineer</h3>
-              <span class="font-mono text-xs px-2.5 py-1 rounded bg-sky-500/15 text-sky-300">2016 — 2021</span>
+              <div>
+                <h3 class="text-lg font-bold text-white">Executive (IT) — Survey of Bangladesh Project</h3>
+                <p class="font-mono text-xs text-sky-400 mt-0.5">Arra Technologies Ltd. • Banani, Dhaka</p>
+              </div>
+              <span class="font-mono text-xs px-2.5 py-1 rounded bg-sky-500/15 text-sky-300">May 01, 2023 — Jun 30, 2024</span>
             </div>
-            <p class="text-slate-300 text-sm mt-2 leading-relaxed">
-              Managed 24/7 NOC operations, core switching/VLAN segmentation, Active Directory &amp; Linux server deployments, automated backup pipelines, and perimeter firewall hardening.
+            <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+              Deployed and administered Windows servers, network hardware, and enterprise computing environments; executed automated backup and disaster recovery operations; monitored throughput/latency capacity; and enforced cybersecurity defenses.
+            </p>
+          </div>
+
+          <!-- Role 4 -->
+          <div class="glass-panel rounded-2xl p-6 border-l-4 border-l-amber-400">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="text-lg font-bold text-white">Network &amp; DevOps Engineer</h3>
+                <p class="font-mono text-xs text-amber-400 mt-0.5">CTrends Software &amp; Services Ltd. • Gulshan-1, Dhaka</p>
+              </div>
+              <span class="font-mono text-xs px-2.5 py-1 rounded bg-amber-500/15 text-amber-300">Dec 19, 2020 — Apr 30, 2023</span>
+            </div>
+            <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+              Installed, configured, and hardened physical, virtual, and cloud Windows &amp; Linux servers, cPanel hosting, and SSL/CSR certificates; designed nationwide WiFi architecture under the BTCL Haor-Baor Broadband WiFi Project; and automated tasks using Bash scripting and SQL.
             </p>
           </div>
         </div>
@@ -519,7 +739,7 @@
     </section>
 
     <!-- CONTACT & CONSULTATION SECTION -->
-    <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-slate-800/70">
+    <section id="contact" class="w-[94%] sm:w-[90%] lg:w-[80%] max-w-[1800px] mx-auto px-2 sm:px-4 py-16 border-t border-slate-800/70">
       <div class="glass-panel rounded-3xl p-8 sm:p-10 glow-cyan">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div class="lg:col-span-6 space-y-4">
@@ -533,9 +753,9 @@
               <div class="flex items-center justify-between p-3.5 rounded-xl bg-slate-900/90 border border-slate-800">
                 <div>
                   <span class="text-slate-400 block text-[11px]">DIRECT EMAIL</span>
-                  <span id="emailText" class="text-cyan-300">kabir.hossain.noc@gmail.com</span>
+                  <span id="emailText" class="text-cyan-300">kabir.ntp@gmail.com</span>
                 </div>
-                <button onclick="copyText('kabir.hossain.noc@gmail.com', 'Email copied to clipboard!')" class="px-3 py-1.5 rounded-lg bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-300 text-xs transition">
+                <button type="button" onclick="copyText('kabir.ntp@gmail.com', 'Email copied to clipboard!')" class="px-3 py-1.5 rounded-lg bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-300 text-xs transition">
                   Copy
                 </button>
               </div>
@@ -546,6 +766,35 @@
                   <span class="text-emerald-300">Dhaka, Bangladesh • Remote &amp; On-Site Global</span>
                 </div>
                 <span class="px-2.5 py-1 rounded bg-emerald-500/10 text-emerald-400 text-[11px]">ACTIVE</span>
+              </div>
+
+              <!-- Social Profile Buttons (LinkedIn & GitHub) -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                <a
+                  href="https://www.linkedin.com/in/kabirhossain99"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between p-3.5 rounded-xl bg-slate-900/90 hover:bg-sky-500/15 border border-slate-800 hover:border-sky-400/50 transition group"
+                >
+                  <div class="flex items-center gap-2.5">
+                    <svg class="w-4 h-4 fill-current text-sky-400" viewBox="0 0 24 24"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>
+                    <span class="text-sky-400 font-semibold">LinkedIn</span>
+                  </div>
+                  <span class="text-xs text-slate-400 group-hover:text-sky-400 transition">Open ↗</span>
+                </a>
+
+                <a
+                  href="https://github.com/kabirhossain-ntp"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between p-3.5 rounded-xl bg-slate-900/90 hover:bg-cyan-500/15 border border-slate-800 hover:border-cyan-400/50 transition group"
+                >
+                  <div class="flex items-center gap-2.5">
+                    <svg class="w-4 h-4 fill-current text-cyan-400" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                    <span class="text-cyan-300 font-semibold">GitHub</span>
+                  </div>
+                  <span class="text-xs text-slate-400 group-hover:text-cyan-400 transition">Open ↗</span>
+                </a>
               </div>
             </div>
           </div>
@@ -582,8 +831,13 @@
 
   <!-- FOOTER -->
   <footer class="relative z-10 border-t border-slate-800/80 py-8 mt-8">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400 font-mono">
+    <div class="w-[94%] sm:w-[90%] lg:w-[80%] max-w-[1800px] mx-auto px-2 sm:px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400 font-mono">
       <div>© <span id="yearNow"></span> Md. Kabir Hossain. All Rights Reserved.</div>
+      <div class="flex items-center gap-5">
+        <a href="https://www.linkedin.com/in/kabirhossain99" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">LinkedIn</a>
+        <a href="https://github.com/kabirhossain-ntp" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition">GitHub</a>
+        <a href="mailto:kabir.ntp@gmail.com" class="hover:text-emerald-400 transition">kabir.ntp@gmail.com</a>
+      </div>
       <div class="text-cyan-400">BUILT FOR ZERO-DOWNTIME INFRASTRUCTURE</div>
     </div>
   </footer>
@@ -596,7 +850,7 @@
           <span id="modalCategory" class="font-mono text-xs text-cyan-400 uppercase"></span>
           <h3 id="modalTitle" class="text-2xl font-extrabold text-white mt-1"></h3>
         </div>
-        <button onclick="closeModal()" class="p-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-400 hover:text-white">✕</button>
+        <button type="button" onclick="closeModal()" class="p-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-400 hover:text-white">✕</button>
       </div>
       <div class="space-y-4 text-sm text-slate-300">
         <div class="p-4 rounded-xl bg-slate-900/90 border border-slate-800">
@@ -617,12 +871,142 @@
   </div>
 
   <!-- TOAST NOTIFICATION -->
-  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden px-4 py-3 rounded-xl bg-emerald-500 text-slate-950 font-semibold text-sm shadow-xl"></div>
+  <div id="toast" class="fixed bottom-24 right-6 z-50 hidden px-4 py-3 rounded-xl bg-emerald-500 text-slate-950 font-semibold text-sm shadow-xl"></div>
+
+  <!-- FLOATING WHATSAPP LIVE CHAT WIDGET (BOTTOM RIGHT) -->
+  <div id="whatsappWidget" class="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-50 flex flex-col items-end no-print">
+    <!-- Expandable Quick-Chat Popover Box -->
+    <div
+      id="waChatBox"
+      class="hidden w-[320px] sm:w-[355px] mb-3 rounded-2xl overflow-hidden glass-panel border border-emerald-500/40 shadow-2xl transition-all duration-200"
+      role="dialog"
+      aria-label="WhatsApp Live Chat with Md. Kabir Hossain"
+    >
+      <!-- WhatsApp Header -->
+      <div class="bg-gradient-to-r from-[#075E54] to-[#128C7E] px-4 py-3.5 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="relative">
+            <img
+              src="1000002099.jpg"
+              alt="Md. Kabir Hossain"
+              class="w-10 h-10 rounded-full object-cover object-top border-2 border-white/80"
+              onerror="this.style.display='none';"
+            />
+            <span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-[#25D366] border-2 border-[#075E54]"></span>
+          </div>
+          <div>
+            <h4 class="text-white keep-white font-bold text-sm leading-tight">Md. Kabir Hossain</h4>
+            <p class="font-mono text-[11px] text-emerald-100 keep-white flex items-center gap-1.5 mt-0.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#25D366] pulse-dot"></span>
+              Online • Direct WhatsApp
+            </p>
+          </div>
+        </div>
+        <button
+          type="button"
+          onclick="toggleWhatsAppChat()"
+          aria-label="Close WhatsApp Chat"
+          class="w-7 h-7 rounded-lg bg-black/20 hover:bg-black/35 text-white keep-white flex items-center justify-center text-sm transition"
+        >
+          ✕
+        </button>
+      </div>
+
+      <!-- Chat Body & Quick Topics -->
+      <div class="p-4 space-y-3 bg-slate-950/90">
+        <div class="p-3 rounded-xl rounded-tl-none bg-slate-900 border border-slate-800 text-xs sm:text-[13px] text-slate-200 leading-relaxed shadow-sm">
+          Assalamu Alaikum! 👋 Need consultation on <span class="text-cyan-400 font-medium">Enterprise Networking</span>, <span class="text-sky-400 font-medium">Server Setup</span>, or <span class="text-emerald-400 font-medium">Cyber Security</span>? Send a message below to chat directly on WhatsApp.
+          <div class="font-mono text-[10px] text-slate-400 text-right mt-1">+880 1601-296109</div>
+        </div>
+
+        <!-- Quick Topic Presets -->
+        <div class="flex flex-wrap gap-1.5 font-mono text-[10px]">
+          <button type="button" onclick="setWaPreset('Hello Md. Kabir Hossain, I would like to discuss an Enterprise Networking project.')" class="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-emerald-500/15 border border-slate-700 hover:border-emerald-500/50 text-slate-300 transition">
+            + Networking
+          </button>
+          <button type="button" onclick="setWaPreset('Hello Md. Kabir Hossain, I need assistance with Linux/Windows Server infrastructure.')" class="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-emerald-500/15 border border-slate-700 hover:border-emerald-500/50 text-slate-300 transition">
+            + Server Setup
+          </button>
+          <button type="button" onclick="setWaPreset('Hello Md. Kabir Hossain, I am interested in a Cyber Security & Firewall audit.')" class="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-emerald-500/15 border border-slate-700 hover:border-emerald-500/50 text-slate-300 transition">
+            + Cyber Security
+          </button>
+        </div>
+
+        <!-- Message Input Form -->
+        <form onsubmit="sendWhatsAppMessage(event)" class="flex items-center gap-2 pt-1">
+          <input
+            id="waMessageInput"
+            type="text"
+            placeholder="Write your message..."
+            class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-[#25D366]"
+          />
+          <button
+            type="submit"
+            aria-label="Send WhatsApp Message"
+            class="shrink-0 px-3.5 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-slate-950 font-bold text-xs sm:text-sm transition shadow-lg shadow-emerald-500/25 flex items-center gap-1.5"
+          >
+            <span>Send</span>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Floating Bottom-Right WhatsApp Launcher Button -->
+    <button
+      id="waLauncherBtn"
+      type="button"
+      onclick="toggleWhatsAppChat()"
+      aria-label="Open WhatsApp Chat"
+      title="Chat on WhatsApp (+880 1601-296109)"
+      class="group relative flex items-center gap-2.5 px-4 py-3.5 rounded-full bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:from-[#2be06f] hover:to-[#15a191] text-white keep-white font-semibold text-sm shadow-xl shadow-emerald-500/30 transition-all duration-300 hover:scale-105"
+    >
+      <span class="relative flex items-center justify-center">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-35"></span>
+        <svg class="w-6 h-6 fill-current relative" viewBox="0 0 24 24">
+          <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+        </svg>
+      </span>
+      <span class="hidden sm:inline font-mono text-xs tracking-wide">WhatsApp Chat</span>
+    </button>
+  </div>
 
   <script>
     document.getElementById('yearNow').textContent = new Date().getFullYear();
 
-    // Case Studies Data
+    // =========================================================
+    // DARK / LIGHT THEME TOGGLE LOGIC
+    // =========================================================
+    function syncThemeUI() {
+      const isDark = document.documentElement.classList.contains('dark');
+      const sunIcon = document.getElementById('sunIcon');
+      const moonIcon = document.getElementById('moonIcon');
+      const label = document.getElementById('themeToggleLabel');
+      if (isDark) {
+        sunIcon.classList.remove('hidden');
+        moonIcon.classList.add('hidden');
+        label.textContent = 'Light';
+      } else {
+        sunIcon.classList.add('hidden');
+        moonIcon.classList.remove('hidden');
+        label.textContent = 'Dark';
+      }
+    }
+
+    function toggleTheme() {
+      const htmlEl = document.documentElement;
+      htmlEl.classList.toggle('dark');
+      const isDark = htmlEl.classList.contains('dark');
+      try {
+        localStorage.setItem('mkh-theme', isDark ? 'dark' : 'light');
+      } catch (e) {}
+      syncThemeUI();
+    }
+    syncThemeUI();
+
+    // =========================================================
+    // CASE STUDIES DATA
+    // =========================================================
     const deployments = [
       {
         title: "Multi-Homed BGP Enterprise Core Backbone",
@@ -691,7 +1075,7 @@
     function renderProjects(filter = 'all') {
       projectsGrid.innerHTML = '';
       const filtered = filter === 'all' ? deployments : deployments.filter(d => d.category === filter);
-      filtered.forEach((item, idx) => {
+      filtered.forEach((item) => {
         const originalIndex = deployments.indexOf(item);
         const card = document.createElement('article');
         card.className = 'glass-panel rounded-2xl p-6 flex flex-col justify-between transition hover:-translate-y-1';
@@ -708,7 +1092,7 @@
             <div class="flex flex-wrap gap-1.5 font-mono text-[11px] mb-4">
               ${item.tags.slice(0, 4).map(t => `<span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-300">${t}</span>`).join('')}
             </div>
-            <button onclick="openModal(${originalIndex})" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-cyan-500/15 border border-slate-700 hover:border-cyan-500/50 text-cyan-300 font-mono text-xs font-semibold transition">
+            <button type="button" onclick="openModal(${originalIndex})" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-cyan-500/15 border border-slate-700 hover:border-cyan-500/50 text-cyan-300 font-mono text-xs font-semibold transition">
               Inspect Architecture Blueprint →
             </button>
           </div>
@@ -731,7 +1115,9 @@
       });
     });
 
-    // Modal Logic
+    // =========================================================
+    // MODAL LOGIC
+    // =========================================================
     function openModal(index) {
       const item = deployments[index];
       document.getElementById('modalCategory').textContent = item.categoryLabel;
@@ -754,36 +1140,41 @@
     document.getElementById('projectModal').addEventListener('click', (e) => {
       if (e.target.id === 'projectModal') closeModal();
     });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
 
-    // Interactive NOC Terminal Logic
+    // =========================================================
+    // INTERACTIVE NOC TERMINAL LOGIC
+    // =========================================================
     const terminalOutput = document.getElementById('terminalOutput');
     const terminalInput = document.getElementById('terminalInput');
 
     const commandResponses = {
-      'help': `<div class="text-cyan-300">Available NOC Commands:</div>
-        <div class="pl-3 text-slate-300">• <span class="text-emerald-400">whoami</span> — Architect credentials &amp; 10+ years summary</div>
-        <div class="pl-3 text-slate-300">• <span class="text-emerald-400">show bgp summary</span> — Inspect multi-homed BGP core peers</div>
-        <div class="pl-3 text-slate-300">• <span class="text-emerald-400">systemctl status cluster</span> — Check HA Linux/Windows cluster nodes</div>
-        <div class="pl-3 text-slate-300">• <span class="text-emerald-400">audit --zero-trust</span> — Execute Zero-Trust &amp; NGFW security audit</div>
-        <div class="pl-3 text-slate-300">• <span class="text-emerald-400">clear</span> — Clear console screen</div>`,
-      'whoami': `<div class="text-emerald-400 font-semibold">Md. Kabir Hossain — Senior Network, Server &amp; Cyber Security Architect</div>
-        <div class="text-slate-300">Experience : 10+ Years in Production Enterprise Infrastructure</div>
-        <div class="text-slate-300">Core Stack : Cisco IOS-XE, Juniper Junos, MikroTik, RHEL/Ubuntu, Windows AD, FortiGate NGFW</div>
-        <div class="text-slate-300">Location   : Dhaka, Bangladesh (Available Globally)</div>`,
-      'show bgp summary': `<div class="text-cyan-300">BGP router identifier 103.248.12.1, local AS number 65001</div>
-        <pre class="text-slate-300 overflow-x-auto text-xs mt-1">Neighbor        V    AS      MsgRcvd   MsgSent   Up/Down   State/PfxRcd
+      'help': `<div class="text-cyan-300 keep-cyan">Available NOC Commands:</div>
+        <div class="pl-3 text-slate-300 keep-white">• <span class="text-emerald-400 keep-emerald">whoami</span> — Architect credentials &amp; experience summary</div>
+        <div class="pl-3 text-slate-300 keep-white">• <span class="text-emerald-400 keep-emerald">show bgp summary</span> — Inspect multi-homed BGP core peers</div>
+        <div class="pl-3 text-slate-300 keep-white">• <span class="text-emerald-400 keep-emerald">systemctl status cluster</span> — Check HA Linux/Windows cluster nodes</div>
+        <div class="pl-3 text-slate-300 keep-white">• <span class="text-emerald-400 keep-emerald">audit --zero-trust</span> — Execute Zero-Trust &amp; NGFW security audit</div>
+        <div class="pl-3 text-slate-300 keep-white">• <span class="text-emerald-400 keep-emerald">clear</span> — Clear console screen</div>`,
+      'whoami': `<div class="text-emerald-400 keep-emerald font-semibold">Md. Kabir Hossain — Senior Network, Server &amp; Cyber Security Architect</div>
+        <div class="text-slate-300 keep-white">Credentials: MCT • MCSA • RHCSA • CCNA • CompTIA A+/N+</div>
+        <div class="text-slate-300 keep-white">Core Stack : Cisco IOS-XE, Juniper Junos, MikroTik, RHEL/Ubuntu, Windows AD, FortiGate NGFW</div>
+        <div class="text-slate-300 keep-white">Contact    : kabir.ntp@gmail.com • Dhaka, Bangladesh</div>`,
+      'show bgp summary': `<div class="text-cyan-300 keep-cyan">BGP router identifier 103.248.12.1, local AS number 65001</div>
+        <pre class="text-slate-300 keep-white overflow-x-auto text-xs mt-1">Neighbor        V    AS      MsgRcvd   MsgSent   Up/Down   State/PfxRcd
 103.248.12.2    4  17494     894210    891044   184d12h   948,210 (UPSTREAM-1)
 103.248.12.6    4   4637     742190    740912   184d12h   948,195 (UPSTREAM-2)
 10.255.0.2      4  65001     412900    412898   365d04h   1,420   (CORE-IBGP-2)</pre>`,
-      'systemctl status cluster': `<div class="text-emerald-400">● ha-enterprise-cluster.service - High-Availability KVM &amp; AD Infrastructure</div>
-        <div class="text-slate-300 pl-3">Loaded: loaded (/etc/systemd/system/ha-cluster.service; enabled)</div>
-        <div class="text-slate-300 pl-3">Active: <span class="text-emerald-400 font-bold">active (running)</span> | Quorum: 4/4 Nodes Online | Load: 0.24, 0.21, 0.19</div>
-        <div class="text-slate-300 pl-3">Storage: Ceph NVMe Pool Healthy (0 degraded objects)</div>`,
-      'audit --zero-trust': `<div class="text-cyan-300">[SCAN] Running CIS Level-2 &amp; Perimeter NGFW Compliance Check...</div>
-        <div class="text-emerald-400">[PASS] IEEE 802.1Q VLAN Micro-Segmentation &amp; ACLs Enforced</div>
-        <div class="text-emerald-400">[PASS] FortiGate HA Active-Passive Failover &amp; IPS Signatures Updated</div>
-        <div class="text-emerald-400">[PASS] SSH Key-Only Auth + MFA Verified Across 150+ Linux/Windows Nodes</div>
-        <div class="text-emerald-300 font-semibold">[RESULT] 0 Critical Vulnerabilities Found • Security Score: 99.4/100</div>`
+      'systemctl status cluster': `<div class="text-emerald-400 keep-emerald">● ha-enterprise-cluster.service - High-Availability KVM &amp; AD Infrastructure</div>
+        <div class="text-slate-300 keep-white pl-3">Loaded: loaded (/etc/systemd/system/ha-cluster.service; enabled)</div>
+        <div class="text-slate-300 keep-white pl-3">Active: <span class="text-emerald-400 keep-emerald font-bold">active (running)</span> | Quorum: 4/4 Nodes Online | Load: 0.24, 0.21, 0.19</div>
+        <div class="text-slate-300 keep-white pl-3">Storage: Ceph NVMe Pool Healthy (0 degraded objects)</div>`,
+      'audit --zero-trust': `<div class="text-cyan-300 keep-cyan">[SCAN] Running CIS Level-2 &amp; Perimeter NGFW Compliance Check...</div>
+        <div class="text-emerald-400 keep-emerald">[PASS] IEEE 802.1Q VLAN Micro-Segmentation &amp; ACLs Enforced</div>
+        <div class="text-emerald-400 keep-emerald">[PASS] FortiGate HA Active-Passive Failover &amp; IPS Signatures Updated</div>
+        <div class="text-emerald-400 keep-emerald">[PASS] SSH Key-Only Auth + MFA Verified Across 150+ Linux/Windows Nodes</div>
+        <div class="text-emerald-300 keep-emerald font-semibold">[RESULT] 0 Critical Vulnerabilities Found • Security Score: 99.4/100</div>`
     };
 
     function runCommand(cmdRaw) {
@@ -794,7 +1185,7 @@
         return;
       }
       const promptLine = document.createElement('div');
-      promptLine.innerHTML = `<span class="text-emerald-400">kabir@noc-core-01:~$</span> <span class="text-white">${cmdRaw}</span>`;
+      promptLine.innerHTML = `<span class="text-emerald-400 keep-emerald">kabir@noc-core-01:~$</span> <span class="text-white keep-white">${cmdRaw}</span>`;
       terminalOutput.appendChild(promptLine);
 
       const responseDiv = document.createElement('div');
@@ -802,7 +1193,7 @@
       if (commandResponses[cmd]) {
         responseDiv.innerHTML = commandResponses[cmd];
       } else {
-        responseDiv.innerHTML = `<span class="text-rose-400">bash: ${cmdRaw}: command not found.</span> Type <span class="text-cyan-300">help</span> for available commands.`;
+        responseDiv.innerHTML = `<span class="text-rose-400">bash: ${cmdRaw}: command not found.</span> <span class="text-slate-300 keep-white">Type</span> <span class="text-cyan-300 keep-cyan">help</span> <span class="text-slate-300 keep-white">for available commands.</span>`;
       }
       terminalOutput.appendChild(responseDiv);
       terminalOutput.scrollTop = terminalOutput.scrollHeight;
@@ -814,7 +1205,9 @@
       terminalInput.value = '';
     });
 
-    // Toast & Clipboard
+    // =========================================================
+    // TOAST, CLIPBOARD & CONTACT HANDLER
+    // =========================================================
     function showToast(msg) {
       const toast = document.getElementById('toast');
       toast.textContent = msg;
@@ -823,7 +1216,19 @@
     }
 
     function copyText(text, msg) {
-      navigator.clipboard.writeText(text).then(() => showToast(msg));
+      try {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = text;
+        tempInput.style.position = 'fixed';
+        tempInput.style.opacity = '0';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast(msg);
+      } catch (err) {
+        showToast(text);
+      }
     }
 
     function handleContactSubmit(e) {
@@ -832,19 +1237,43 @@
       const domain = document.getElementById('projectDomain').value;
       const brief = document.getElementById('projectBrief').value;
       const subject = encodeURIComponent(`Infrastructure Consultation: ${domain} — ${name}`);
-      const body = encodeURIComponent(`Hello Md. Kabir Hossain,
-
-Organization/Name: ${name}
-Domain: ${domain}
-
-Project Brief:
-${brief}
-`);
-      window.location.href = `mailto:kabir.hossain.noc@gmail.com?subject=${subject}&body=${body}`;
+      const body = encodeURIComponent(`Hello Md. Kabir Hossain,\n\nOrganization/Name: ${name}\nDomain: ${domain}\n\nProject Brief:\n${brief}\n`);
+      window.location.href = `mailto:kabir.ntp@gmail.com?subject=${subject}&body=${body}`;
       showToast('Opening email client with your formatted brief!');
     }
 
-    // Live Network Topology Background Canvas
+    // =========================================================
+    // WHATSAPP LIVE CHAT WIDGET HANDLERS
+    // =========================================================
+    const WHATSAPP_NUMBER = '8801601296109';
+
+    function toggleWhatsAppChat() {
+      const chatBox = document.getElementById('waChatBox');
+      const input = document.getElementById('waMessageInput');
+      chatBox.classList.toggle('hidden');
+      if (!chatBox.classList.contains('hidden')) {
+        setTimeout(() => input.focus(), 100);
+      }
+    }
+
+    function setWaPreset(text) {
+      const input = document.getElementById('waMessageInput');
+      input.value = text;
+      input.focus();
+    }
+
+    function sendWhatsAppMessage(e) {
+      e.preventDefault();
+      const input = document.getElementById('waMessageInput');
+      const rawText = input.value.trim() || 'Assalamu Alaikum Md. Kabir Hossain, I visited your portfolio and would like to connect.';
+      const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(rawText)}`;
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+      showToast('Opening WhatsApp chat...');
+    }
+
+    // =========================================================
+    // LIVE NETWORK TOPOLOGY BACKGROUND CANVAS (THEME-AWARE)
+    // =========================================================
     const canvas = document.getElementById('nocCanvas');
     const ctx = canvas.getContext('2d');
     let nodes = [];
@@ -868,7 +1297,9 @@ ${brief}
     }
 
     function animateTopology() {
+      const isDark = document.documentElement.classList.contains('dark');
       ctx.clearRect(0, 0, canvas.width, canvas.height);
+
       for (let i = 0; i < nodes.length; i++) {
         const n1 = nodes[i];
         n1.x += n1.vx;
@@ -881,7 +1312,9 @@ ${brief}
           const dist = Math.hypot(n1.x - n2.x, n1.y - n2.y);
           if (dist < 165) {
             ctx.beginPath();
-            ctx.strokeStyle = `rgba(6, 182, 212, ${0.18 * (1 - dist / 165)})`;
+            ctx.strokeStyle = isDark
+              ? `rgba(6, 182, 212, ${0.18 * (1 - dist / 165)})`
+              : `rgba(2, 132, 199, ${0.22 * (1 - dist / 165)})`;
             ctx.lineWidth = 1;
             ctx.moveTo(n1.x, n1.y);
             ctx.lineTo(n2.x, n2.y);
@@ -890,7 +1323,11 @@ ${brief}
         }
 
         ctx.beginPath();
-        ctx.fillStyle = i % 5 === 0 ? '#10b981' : '#06b6d4';
+        if (isDark) {
+          ctx.fillStyle = i % 5 === 0 ? '#10b981' : '#06b6d4';
+        } else {
+          ctx.fillStyle = i % 5 === 0 ? '#059669' : '#0284c7';
+        }
         ctx.arc(n1.x, n1.y, n1.r, 0, Math.PI * 2);
         ctx.fill();
       }
