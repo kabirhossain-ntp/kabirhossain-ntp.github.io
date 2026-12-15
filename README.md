@@ -1,25 +1,59 @@
-# Md. Kabir Hossain — Enterprise Network, Server & Cyber Security Portfolio
+# Md. Kabir Hossain — Network, Server & Cyber Security Portfolio
 
-Official SEO-optimized portfolio website showcasing **10+ years of experience** in Enterprise Networking, Server Infrastructure, and Cyber Security.
+Personal portfolio website of **Md. Kabir Hossain**, Senior Network, Server & Cyber Security specialist based in Dhaka, Bangladesh.
 
-## Folder Structure for GitHub Pages
+🌐 **Live site:** https://kabirhossain-ntp.github.io/
 
-Before pushing to GitHub, place your portrait image (`1000002099.jpg`) in the **same root folder** as `index.html`:
+## About
+
+The site presents enterprise networking, server infrastructure, and cyber security work, including:
+
+- Core domains: Enterprise Networking (BGP/OSPF, Cisco, Juniper, MikroTik), Server & Virtualization (Linux, Windows Server, Proxmox/KVM), and Cyber Security & Defense (NGFW, Zero-Trust, SIEM)
+- An interactive NOC terminal demo with sample diagnostic commands (`help`, `whoami`, `show bgp summary`, `systemctl status cluster`, `audit --zero-trust`)
+- Filterable architecture deployment case studies with detail modals
+- Professional experience and vendor certifications (MCT, MCSA, RHCSA, Cisco CCNA/CCNP track, CompTIA A+/N+, NSDA Level-3)
+- Contact form (opens the visitor's email client with a pre-filled brief), WhatsApp quick chat, and LinkedIn/GitHub profile links
+- Dark/light theme toggle, saved in the browser
+
+## Repository Structure
 
 ```text
-your-repo/
-├── index.html
-├── 1000002099.jpg
+kabirhossain-ntp.github.io/
+├── index.html      # Entire site: markup, styles, and scripts in one file
+├── 1000002099.jpg  # Portrait photo used in the hero and social previews
+├── robots.txt      # Search-engine crawling rules
+├── sitemap.xml     # Sitemap for search engines
 └── README.md
 ```
 
-## How to Deploy on GitHub Pages (Free Hosting)
+## Tech Stack
 
-1. Create a new public repository on GitHub (e.g., `kabir-portfolio` or `yourusername.github.io`).
-2. Upload `index.html`, `1000002099.jpg`, and `README.md` to the root of the repository.
-3. Go to **Repository Settings → Pages**.
-4. Under **Build and deployment → Branch**, select `main` and `/ (root)`, then click **Save**.
-5. Your live portfolio will be published at `https://<your-username>.github.io/<repo-name>/`.
+- HTML5 with Tailwind CSS (CDN) and custom CSS
+- Vanilla JavaScript (theme toggle, case-study filtering/modal, terminal demo, contact and WhatsApp handlers, animated topology canvas)
+- Google Fonts: Plus Jakarta Sans and JetBrains Mono
+- SEO: meta description, canonical URL, Open Graph/Twitter cards, Schema.org `Person` structured data, `robots.txt`, and `sitemap.xml`
 
-## Customization Notes
-- Update the placeholder email (`kabir.hossain.noc@gmail.com`) and `<link rel="canonical" ...>` inside `index.html` with your live GitHub Pages URL.
+## Local Preview
+
+No build step is required. Open `index.html` in a browser, or serve the folder:
+
+```bash
+python3 -m http.server 8000
+# then visit http://localhost:8000
+```
+
+## Deployment (GitHub Pages)
+
+This repository is published with GitHub Pages from the `main` branch root:
+
+1. Push changes to `main`.
+2. In **Settings → Pages**, keep **Build and deployment → Branch** set to `main` and `/ (root)`.
+3. The site updates at https://kabirhossain-ntp.github.io/ within a few minutes.
+
+## Contact
+
+- Email: kabir.ntp@gmail.com
+- LinkedIn: https://www.linkedin.com/in/kabirhossain99
+- GitHub: https://github.com/kabirhossain-ntp
+
+© Md. Kabir Hossain. All rights reserved.
