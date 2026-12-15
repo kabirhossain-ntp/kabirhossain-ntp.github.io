@@ -9,10 +9,11 @@ Personal portfolio website of **Md. Kabir Hossain**, Senior Network, Server & Cy
 The site presents enterprise networking, server infrastructure, and cyber security work, including:
 
 - Core domains: Enterprise Networking (BGP/OSPF, Cisco, Juniper, MikroTik), Server & Virtualization (Linux, Windows Server, Proxmox/KVM), and Cyber Security & Defense (NGFW, Zero-Trust, SIEM)
-- An interactive NOC terminal demo with sample diagnostic commands (`help`, `whoami`, `show bgp summary`, `systemctl status cluster`, `audit --zero-trust`)
-- Filterable architecture deployment case studies with detail modals
+- A Ctrl/⌘K command palette for jumping between sections
+- Filterable project deployments (Networking / Server & Cloud / Cyber Security)
+- Writing & tutorials section and a /uses-style tools list
 - Professional experience and vendor certifications (MCT, MCSA, RHCSA, Cisco CCNA/CCNP track, CompTIA A+/N+, NSDA Level-3)
-- Contact form (opens the visitor's email client with a pre-filled brief), WhatsApp quick chat, and LinkedIn/GitHub profile links
+- Contact form (opens the visitor's email client with a pre-filled brief), floating WhatsApp chat button, and LinkedIn/GitHub profile links
 - Dark/light theme toggle, saved in the browser
 
 ## Repository Structure
@@ -29,8 +30,8 @@ kabirhossain-ntp.github.io/
 ## Tech Stack
 
 - HTML5 with Tailwind CSS (CDN) and custom CSS
-- Vanilla JavaScript (theme toggle, case-study filtering/modal, terminal demo, contact and WhatsApp handlers, animated topology canvas)
-- Google Fonts: Plus Jakarta Sans and JetBrains Mono
+- Vanilla JavaScript (theme toggle, project filtering, command palette, contact form handler)
+- Google Fonts: Inter and JetBrains Mono
 - SEO: meta description, canonical URL, Open Graph/Twitter cards, Schema.org `Person` structured data, `robots.txt`, and `sitemap.xml`
 
 ## Local Preview
