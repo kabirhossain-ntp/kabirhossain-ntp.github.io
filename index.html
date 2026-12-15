@@ -232,7 +232,7 @@ footer{margin-top:72px;border-top:1px solid var(--line);padding:34px 0 44px}
     <a class="brand" href="#about"><span class="avatar-badge">KH</span> Md. Kabir Hossain</a>
     <nav class="links" aria-label="Sections">
       <a href="#about" class="active">About</a>
-      <a href="#resume">Résumé</a>
+      <a href="#resume">Resume</a>
       <a href="#projects">Projects</a>
       <a href="#writing">Writing</a>
       <a href="#uses">Uses</a>
@@ -254,7 +254,7 @@ footer{margin-top:72px;border-top:1px solid var(--line);padding:34px 0 44px}
       <h1>Hi, I'm Kabir. I build <span class="hl">resilient networks</span> and zero-trust defenses.</h1>
       <p class="lede">Senior Network, Server &amp; Cyber Security specialist at <a href="#resume">E-Learning &amp; Earning Ltd.</a> in Dhaka, Bangladesh. 10+ years designing multi-homed BGP/OSPF backbones, high-availability Linux &amp; Windows Server clusters, and perimeter-to-endpoint security — and teaching CCNA, CCNP and server administration.</p>
       <div class="cta-row">
-        <a class="btn primary" href="#resume">View résumé <span aria-hidden="true">→</span></a>
+        <a class="btn primary" href="#resume">View resume <span aria-hidden="true">→</span></a>
         <a class="btn" href="#contact">Get in touch</a>
       </div>
     </div>
@@ -377,10 +377,10 @@ footer{margin-top:72px;border-top:1px solid var(--line);padding:34px 0 44px}
   <section id="resume">
     <div class="sec-head">
       <div>
-        <div class="kicker">Résumé</div>
+        <div class="kicker">Resume</div>
         <h2>Experience &amp; certifications</h2>
       </div>
-      <button class="btn no-print" id="printBtn">↓ Download résumé</button>
+      <button class="btn no-print" id="printBtn">↓ Download resume</button>
     </div>
     <div class="resume">
       <div class="resume-top">
@@ -539,7 +539,7 @@ footer{margin-top:72px;border-top:1px solid var(--line);padding:34px 0 44px}
 <!-- COMMAND PALETTE -->
 <div class="palette-back" id="paletteBack" role="dialog" aria-modal="true" aria-label="Jump to section">
   <div class="palette">
-    <input id="paletteInput" type="text" placeholder="Jump to…  (About, Résumé, Projects, Writing, Uses, Contact)" autocomplete="off">
+    <input id="paletteInput" type="text" placeholder="Jump to…  (About, Resume, Projects, Writing, Uses, Contact)" autocomplete="off">
     <ul id="paletteList"></ul>
   </div>
 </div>
@@ -560,7 +560,7 @@ filters.forEach(function(btn){btn.addEventListener('click',function(){
   projects.forEach(function(p){p.hidden=!(f==='all'||p.getAttribute('data-cat')===f)});
 });});
 
-// Download résumé (page is also print-clean from the browser menu)
+// Download resume (page is also print-clean from the browser menu)
 function downloadResume(){
   var text=[
     'MD. KABIR HOSSAIN',
@@ -606,11 +606,11 @@ var sections=[
   {label:'About',hint:'#about',target:'#about'},
   {label:'Expertise',hint:'#expertise',target:'#expertise'},
   {label:'Projects',hint:'#projects',target:'#projects'},
-  {label:'Résumé',hint:'#resume',target:'#resume'},
+  {label:'Resume',hint:'#resume',target:'#resume'},
   {label:'Writing & tutorials',hint:'#writing',target:'#writing'},
   {label:'Uses',hint:'#uses',target:'#uses'},
   {label:'Contact',hint:'#contact',target:'#contact'},
-  {label:'Download résumé',hint:'action',target:'print'},
+  {label:'Download resume',hint:'action',target:'print'},
   {label:'Toggle dark mode',hint:'action',target:'theme'},
   {label:'Email Kabir',hint:'kabir.ntp@gmail.com',target:'mailto:kabir.ntp@gmail.com'}
 ];
